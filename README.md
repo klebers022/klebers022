@@ -1,184 +1,108 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D1117,50:161B22,100:00D9FF&text=Kleber%20da%20Silva&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Software%20Developer%20%7C%20Full%20Stack&descAlignY=58&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D1117,50:161B22,100:00D9FF&text=Kleber%20da%20Silva&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Desenvolvedor%20Full%20Stack&descAlignY=58&descSize=16"/>
 
-<a href="https://www.linkedin.com/in/kleberdasilva-/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:klebersduarte@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/klebers022">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Desenvolvedor Full Stack que leva aplicações da arquitetura ao deploy em produção.**
 
-<br/><br/>
+<a href="https://www.linkedin.com/in/kleberdasilva-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:klebersduarte@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/klebers022/ApiNexaDesk"><img src="https://img.shields.io/badge/Projeto%20em%20destaque-NexaDesk-00D9FF?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Software+Developer+%F0%9F%92%BB;React+%7C+TypeScript+%7C+Node.js;Construindo+solu%C3%A7%C3%B5es+web+escal%C3%A1veis;Transformando+problemas+em+software." />
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=React+%7C+TypeScript+%7C+Node.js+%7C+PostgreSQL;Docker+%7C+GitHub+Actions+%7C+Azure;Do+c%C3%B3digo+ao+deploy+em+produ%C3%A7%C3%A3o." />
 
 </div>
 
 ---
 
-## `> whoami`
+## 👨‍💻 Sobre mim
 
-```ts
-const kleber = {
-  role: "Software Developer Jr.",
-  education: "Análise e Desenvolvimento de Sistemas @ FIAP",
-  location: "São Paulo, Brasil 🇧🇷",
+Sou Desenvolvedor de Software com foco em **aplicações Full Stack, automação e integrações entre sistemas**. Curso Análise e Desenvolvimento de Sistemas na **FIAP** e moro em São Paulo.
 
-  focus: [
-    "Full Stack Development",
-    "Web Applications",
-    "APIs REST",
-    "Automation"
-  ],
+No dia a dia trabalho com **React, TypeScript, Node.js, PostgreSQL, APIs REST, Docker e Git**, construindo soluções para problemas reais de negócio: desde automações que eliminam trabalho manual até sistemas completos com autenticação, controle de acesso e dados isolados por cliente.
 
-  currentStack: [
-    "React",
-    "TypeScript",
-    "Node.js",
-    "Express",
-    "Supabase",
-    "Tailwind CSS"
-  ],
+O que mais me interessa é o ciclo inteiro. Gosto de participar da definição da ideia, desenhar a arquitetura, implementar backend e frontend, escrever testes, containerizar, automatizar o pipeline e acompanhar a aplicação até ela estar rodando em produção. Entender o que acontece depois do `git push` mudou a forma como escrevo código.
 
-  goal: "Construir produtos úteis, escaláveis e com boas experiências."
-};
+Hoje estou aprofundando meus conhecimentos em **Cloud, DevOps, arquitetura de software e Inteligência Artificial aplicada a produtos**, e uso meus projetos pessoais como laboratório: cada um precisa resolver um problema concreto e ir além de um CRUD.
+
+```text
+▸ Atuação     Full Stack · APIs REST · Automação · Integrações
+▸ Formação    Análise e Desenvolvimento de Sistemas @ FIAP
+▸ Estudando   Cloud & DevOps · Arquitetura de Software · IA aplicada
 ```
 
-Desenvolvedor apaixonado por transformar problemas reais em soluções através de software.
+---
 
-Atualmente trabalho principalmente com desenvolvimento **Full Stack**, criando aplicações web, APIs, automações e integrações entre sistemas.
+## 🛠️ Tecnologias e ferramentas
 
-Tenho experiência com projetos envolvendo **React, TypeScript, Node.js, Java, bancos de dados, APIs REST, automações e Inteligência Artificial**.
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend & Dados**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/APIs_REST-005571?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=databricks&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+
+**DevOps & Cloud**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-0D1117?style=flat-square&logo=githubactions&logoColor=00D9FF)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+
+**Ferramentas**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ---
 
-# ⚡ Tech Stack
-
-### Front-end
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,figma"/>
-</p>
-
-### Back-end
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python"/>
-</p>
-
-### Database & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=supabase,mysql,postgres,docker,vercel"/>
-</p>
-
-### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux"/>
-</p>
-
----
-
-# 🚀 Featured Projects
+## 🚀 Projeto em Destaque — NexaDesk
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td>
 
-### 🚗 HelpCar
+**Plataforma Full Stack de gerenciamento de chamados multiempresa**, construída e colocada em produção por mim, de ponta a ponta.
 
-Sistema desenvolvido durante um projeto acadêmico em parceria com a **Porto Seguro**.
+Cada empresa opera em um ambiente isolado, com seus próprios usuários, equipes, filas de chamados, base de conhecimento e dashboards. A API conta com **mais de 50 endpoints REST**, triagem de chamados assistida por IA e uma esteira de entrega automatizada até uma VM Linux na Azure.
 
-Utiliza tecnologia para auxiliar na identificação de possíveis problemas mecânicos a partir de alertas apresentados pelo veículo.
+```text
+Arquitetura → Backend → Frontend → Banco de dados → Testes
+     → Docker → CI/CD → Linux → Azure → Nginx → HTTPS → Deploy
+```
 
-**Tech**
+| Camada | O que foi feito |
+|---|---|
+| 🧱 **Arquitetura** | Multi-tenant com isolamento de dados por empresa e controle de acesso por perfil (`SUPER_ADMIN`, `COMPANY_ADMIN`, `ANALYST`, `REQUESTER`) |
+| ⚙️ **Backend** | API REST em Node.js + Express + TypeScript, validação com Zod, autenticação JWT |
+| 🖥️ **Frontend** | React + TypeScript + Vite, TanStack Query, React Hook Form, Tailwind e dashboards com Recharts |
+| 🗄️ **Banco de dados** | PostgreSQL com queries parametrizadas e modelagem orientada a tenants |
+| 🤖 **IA** | Triagem de chamados com Google Gemini e fallback heurístico |
+| 🧪 **Qualidade** | Testes automatizados com Vitest + Supertest e checagem de tipos no pipeline |
+| 🐳 **Containers** | Dockerfile multi-stage com imagem enxuta e execução como usuário não-root |
+| 🔄 **CI/CD** | GitHub Actions: testes → build → imagem Docker → deploy via SSH |
+| ☁️ **Infraestrutura** | VM Linux na Microsoft Azure, Nginx como reverse proxy, HTTPS com Certbot e domínio configurado |
 
-`JavaScript` `HTML` `CSS` `AI`
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square\&logo=github)](https://github.com/klebers022/helpcarnext)
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🌧️ FloodAlert
-
-Aplicação voltada ao monitoramento de enchentes e auxílio na localização de rotas mais seguras.
-
-Possui cadastro de alertas, informações meteorológicas e recursos de localização.
-
-**Tech**
-
-`React` `.NET` `REST API`
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square\&logo=github)](https://github.com/klebers022/FloodAlert)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Hackathon CAPES
-
-Projeto desenvolvido para melhorar a experiência de pesquisa no portal CAPES utilizando **Inteligência Artificial e chatbot**.
-
-**Tech**
-
-`React` `Node.js` `AI` `REST API`
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square\&logo=github)](https://github.com/Giovani-SantAna-Pedroso/Hackathon_CAPES)
-
-</td>
-
-<td width="50%" valign="top">
-
-### ✉️ SmartEmail
-
-Plataforma para criação e envio inteligente de e-mails utilizando automações e Inteligência Artificial.
-
-Inclui geração de conteúdo e histórico de envios.
-
-**Tech**
-
-`React` `TypeScript` `Power Automate` `AI`
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square\&logo=github)](https://github.com/klebers022/smartemail)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🐾 AdoteJá
-
-Aplicação para conectar animais disponíveis para adoção com possíveis adotantes.
-
-**Tech**
-
-`React` `Java` `Oracle DB`
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square\&logo=github)](https://github.com/klebers022/AdoteJa)
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📱 Motix
-
-Aplicativo mobile para gerenciamento e organização de pátios.
-
-**Tech**
-
-`React Native` `Expo`
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square\&logo=github)](https://github.com/klebers022/motix-app)
+<p>
+<a href="https://github.com/klebers022/ApiNexaDesk"><img src="https://img.shields.io/badge/API-ApiNexaDesk-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://github.com/klebers022/NexaDesk"><img src="https://img.shields.io/badge/Frontend-NexaDesk-181717?style=for-the-badge&logo=github"/></a>
+</p>
 
 </td>
 </tr>
@@ -186,17 +110,85 @@ Aplicativo mobile para gerenciamento e organização de pátios.
 
 ---
 
-# 📊 GitHub Analytics
+## 📂 Outros projetos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ✉️ SmartEmail
+Plataforma de criação e envio de e-mails com geração de conteúdo por IA, automação de disparos e histórico de envios.
+
+`React` `TypeScript` `Power Automate` `IA`
+
+[Repositório →](https://github.com/klebers022/smartemail)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Hackathon CAPES
+Chatbot com IA para melhorar a experiência de busca e pesquisa no portal de periódicos da CAPES.
+
+`React` `Node.js` `IA` `API REST`
+
+[Repositório →](https://github.com/Giovani-SantAna-Pedroso/Hackathon_CAPES)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌧️ FloodAlert
+Monitoramento de enchentes com cadastro de alertas, dados meteorológicos e sugestão de rotas mais seguras.
+
+`React` `.NET` `API REST`
+
+[Repositório →](https://github.com/klebers022/FloodAlert)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 HelpCar
+Projeto acadêmico em parceria com a **Porto Seguro** que usa IA para identificar possíveis problemas mecânicos a partir dos alertas do veículo.
+
+`JavaScript` `HTML` `CSS` `IA`
+
+[Repositório →](https://github.com/klebers022/helpcarnext)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐾 AdoteJá
+Aplicação que conecta animais disponíveis para adoção a possíveis adotantes.
+
+`React` `Java` `Oracle DB`
+
+[Repositório →](https://github.com/klebers022/AdoteJa)
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 Motix
+Aplicativo mobile para gerenciamento e organização de pátios.
+
+`React Native` `Expo`
+
+[Repositório →](https://github.com/klebers022/motix-app)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=klebers022&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF"/>
-
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=klebers022&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF"/>
-
-</div>
-
-<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=klebers022&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF"/>
 
@@ -204,44 +196,14 @@ Aplicativo mobile para gerenciamento e organização de pátios.
 
 ---
 
-# 🧠 Atualmente estudando
-
-```text
-▸ Arquitetura Full Stack
-▸ React + TypeScript
-▸ APIs REST com Node.js
-▸ Clean Code & Design Patterns
-▸ Cloud & DevOps
-▸ Inteligência Artificial aplicada a software
-```
-
----
-
-# 🐍 Contributions
+## 🤝 Contato
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/klebers022/klebers022/output/github-contribution-grid-snake-dark.svg)
+Aberto a oportunidades e a conversas sobre desenvolvimento, arquitetura, cloud e automação.
 
-</div>
-
----
-
-# 🤝 Let's connect
-
-<div align="center">
-
-Estou sempre aberto para conversar sobre **tecnologia, desenvolvimento de software, projetos e novas ideias**.
-
-<br/>
-
-<a href="mailto:klebersduarte@gmail.com">
-  <img src="https://img.shields.io/badge/Email-klebersduarte%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/kleberdasilva-/">
-  <img src="https://img.shields.io/badge/LinkedIn-Kleber%20da%20Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<a href="https://www.linkedin.com/in/kleberdasilva-/"><img src="https://img.shields.io/badge/LinkedIn-Kleber%20da%20Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:klebersduarte@gmail.com"><img src="https://img.shields.io/badge/Email-klebersduarte%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
