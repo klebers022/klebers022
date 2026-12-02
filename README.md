@@ -2,13 +2,13 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0D1117,55:161B22,100:00D9FF&text=Kleber%20da%20Silva&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full%20Stack%20%E2%80%A2%20Sistemas%20Distribu%C3%ADdos%20%E2%80%A2%20Cloud%20%26%20DevOps&descAlignY=58&descSize=16&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=Construo+sistemas+que+n%C3%A3o+perdem+dados.;10.000+eventos+sob+caos.+0+perdidos.;Outbox+%E2%80%A2+RabbitMQ+%E2%80%A2+Kubernetes+%E2%80%A2+GitOps;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Da+arquitetura+ao+deploy+em+produ%C3%A7%C3%A3o." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=Construo+sistemas+que+n%C3%A3o+perdem+dados.;10.000+eventos+sob+caos.+0+perdidos.;Help+desk+multiempresa+com+IA+que+resolve+antes+do+chamado.;Outbox+%E2%80%A2+RabbitMQ+%E2%80%A2+Kubernetes+%E2%80%A2+GitOps;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Da+arquitetura+ao+deploy+em+produ%C3%A7%C3%A3o." />
 
 <p>
 <a href="https://www.linkedin.com/in/kleberdasilva-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:klebersduarte@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/klebers022/hookline"><img src="https://img.shields.io/badge/🪝_Hookline-ver_projeto-00D9FF?style=for-the-badge&labelColor=0D1117"/></a>
-<a href="#-também-em-produção--nexadesk"><img src="https://img.shields.io/badge/🎫_NexaDesk-ver_projeto-00D9FF?style=for-the-badge&labelColor=0D1117"/></a>
+<a href="#-hookline--webhooks-que-não-se-perdem"><img src="https://img.shields.io/badge/🪝_Hookline-ver_projeto-00D9FF?style=for-the-badge&labelColor=0D1117"/></a>
+<a href="#-nexadesk--help-desk-multiempresa-com-ia"><img src="https://img.shields.io/badge/🎫_NexaDesk-ver_projeto-A371F7?style=for-the-badge&labelColor=0D1117"/></a>
 </p>
 
 <img src="https://img.shields.io/badge/📍_São_Paulo,_Brasil-161B22?style=flat-square"/>
@@ -36,7 +36,30 @@ Gosto de participar do ciclo inteiro: a ideia, a arquitetura, o backend e o fron
 
 <br/>
 
-## 🪝 Projeto em destaque — Hookline
+## ⭐ Projetos em destaque
+
+<table>
+<tr>
+<th width="50%">🪝 <a href="#-hookline--webhooks-que-não-se-perdem">Hookline</a></th>
+<th width="50%">🎫 <a href="#-nexadesk--help-desk-multiempresa-com-ia">NexaDesk</a></th>
+</tr>
+<tr>
+<td valign="top"><b>O problema:</b> entregar webhooks sem perder nenhum, mesmo com tudo caindo.</td>
+<td valign="top"><b>O problema:</b> um help desk para várias empresas no mesmo sistema, sem que uma veja os dados da outra.</td>
+</tr>
+<tr>
+<td valign="top"><b>O difícil:</b> mensageria, retries, idempotência, Kubernetes e GitOps.</td>
+<td valign="top"><b>O difícil:</b> multi-tenant, RBAC, IA com fallback e deploy automatizado.</td>
+</tr>
+<tr>
+<td valign="top"><b>A prova:</b> 10.000 eventos sob caos, 0 perdidos.</td>
+<td valign="top"><b>A prova:</b> 53 endpoints, 4 perfis de acesso, CI/CD até a Azure.</td>
+</tr>
+</table>
+
+<br/>
+
+## 🪝 Hookline — webhooks que não se perdem
 
 <div align="center">
 
@@ -134,27 +157,112 @@ Gosto de participar do ciclo inteiro: a ideia, a arquitetura, o backend e o fron
 
 <br/>
 
-## 🎫 Também em produção — NexaDesk
+## 🎫 NexaDesk — help desk multiempresa com IA
+
+<div align="center">
+
+<a href="https://github.com/klebers022/ApiNexaDesk"><img width="100%" src="./assets/nexadesk-flow.svg" alt="Animação do NexaDesk: o solicitante descreve o problema, o assistente de IA classifica e o pedido é resolvido por um artigo ou vira chamado na fila do analista"/></a>
+
+### A IA resolve antes de virar chamado
+
+<sub>Uma plataforma SaaS de chamados para várias empresas: cada uma com seus usuários, equipes, categorias, base de conhecimento e dados isolados. Fiz a modelagem, a API, o frontend, os testes, o container e o pipeline até a VM na Azure.</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/endpoints_REST-53-A371F7?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/domínios-13-A371F7?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/RBAC-4_perfis-A371F7?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/multi--tenant-company__id_em_toda_query-A371F7?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/IA-Gemini_%2B_fallback-3FB950?style=flat-square&labelColor=0D1117"/>
+
+</div>
+
+> [!TIP]
+> **IA que nunca deixa o usuário sem resposta.** O assistente classifica o pedido (categoria, prioridade, título e confiança) e busca soluções nos artigos publicados da própria empresa. O solicitante pode resolver ali mesmo, sem abrir chamado. Se precisar, o chamado e o registro da interação são criados **na mesma transação**. Sem chave do Gemini ou se o modelo falhar, uma heurística assume a triagem.
 
 <table>
 <tr>
-<td valign="top">
+<td width="33%" valign="top">
 
-**Plataforma Full Stack de chamados multiempresa**, levada por mim da modelagem do banco ao HTTPS na VM de produção.
+#### 🧠 IA aplicada
 
-`Arquitetura` → `Backend` → `Frontend` → `Banco` → `Testes` → `Docker` → `CI/CD` → `Azure` → `Nginx` → `HTTPS` ✅
+- Triagem com **Gemini 2.5 Flash** e saída JSON validada
+- **Fallback heurístico** por urgência, impacto e tema
+- Busca na **base de conhecimento** do tenant
+- **Auditoria** de cada interação com IA
 
-- **53 endpoints REST** em Node.js + Express + TypeScript, validação com Zod e testes com Vitest + Supertest
-- **Multi-tenant** com dados isolados por empresa e **RBAC** com 4 perfis (`SUPER_ADMIN`, `COMPANY_ADMIN`, `ANALYST`, `REQUESTER`)
-- **Triagem de chamados com IA** (Gemini) e dashboards em React + TanStack Query + Recharts
-- **Docker multi-stage** com usuário não-root, **GitHub Actions** com deploy automático via SSH numa **VM Linux na Azure**, atrás de **Nginx** com Let's Encrypt
+</td>
+<td width="33%" valign="top">
 
-<a href="https://github.com/klebers022/ApiNexaDesk"><img src="https://img.shields.io/badge/Repositório-API-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://github.com/klebers022/NexaDesk"><img src="https://img.shields.io/badge/Repositório-Frontend-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+#### 🏢 Multiempresa e segurança
+
+- **Isolamento por `company_id`** em todas as queries
+- **RBAC**: `SUPER_ADMIN`, `COMPANY_ADMIN`, `ANALYST`, `REQUESTER`
+- **JWT** que confere o usuário no banco a cada requisição
+- **Zod**, SQL parametrizado, Helmet, CORS e rate limit
+
+</td>
+<td width="33%" valign="top">
+
+#### 🚢 Entrega
+
+- **Docker multi-stage** com usuário não-root
+- **GitHub Actions**: typecheck, testes e build
+- **Deploy automático via SSH** após o CI na `main`
+- **VM Linux na Azure** atrás de **Nginx** com HTTPS (Certbot)
 
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>🔐 O caminho de uma requisição e do deploy</b></summary>
+<br/>
+
+```text
+Request → rate limit → JWT (usuário conferido no banco) → RBAC → Zod
+        → service com regra de negócio → SQL parametrizado filtrado por company_id → JSON
+```
+
+```mermaid
+flowchart LR
+  dev([git push main]) --> ci[CI: typecheck · test · docker build]
+  ci -->|sucesso| ssh[Deploy via SSH]
+  ssh --> vm[VM Linux na Azure]
+  user([Usuário]) -->|HTTPS| nginx[Nginx + Certbot]
+  vm -.-> nginx
+  nginx -->|127.0.0.1:3000| api[Container da API]
+  api --> db[(PostgreSQL / Supabase)]
+  api -.->|opcional| gemini[Gemini]
+```
+
+<sub>No frontend: React + TypeScript + Vite, React Router com guards por perfil, TanStack Query, React Hook Form + Zod, Tailwind e dashboards em Recharts. São 14 rotas consumindo 42 operações da API.</sub>
+
+</details>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://github.com/klebers022/ApiNexaDesk"><img src="https://img.shields.io/badge/Repositório-API-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/klebers022/NexaDesk"><img src="https://img.shields.io/badge/Repositório-Frontend-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/klebers022/ApiNexaDesk/blob/main/docs/architecture.md"><img src="https://img.shields.io/badge/Arquitetura-ler-0D1117?style=for-the-badge&logo=readthedocs&logoColor=A371F7"/></a>
+<a href="https://github.com/klebers022/ApiNexaDesk/blob/main/docs/ai-assistant.md"><img src="https://img.shields.io/badge/Assistente_IA-como_funciona-0D1117?style=for-the-badge&logo=googlegemini&logoColor=A371F7"/></a>
+
+</div>
 
 <br/>
 
@@ -180,6 +288,7 @@ Gosto de participar do ciclo inteiro: a ideia, a arquitetura, o backend e o fron
 <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
 <img src="https://img.shields.io/badge/APIs_REST-0D1117?style=for-the-badge&logo=swagger&logoColor=00D9FF"/>
 </td>
