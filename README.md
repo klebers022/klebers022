@@ -2,13 +2,11 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0D1117,55:161B22,100:00D9FF&text=Kleber%20da%20Silva&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full%20Stack%20%E2%80%A2%20Sistemas%20Distribu%C3%ADdos%20%E2%80%A2%20Cloud%20%26%20DevOps&descAlignY=58&descSize=16&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=Construo+sistemas+que+n%C3%A3o+perdem+dados.;10.000+eventos+sob+caos.+0+perdidos.;Help+desk+multiempresa+com+IA+que+resolve+antes+do+chamado.;Outbox+%E2%80%A2+RabbitMQ+%E2%80%A2+Kubernetes+%E2%80%A2+GitOps;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Da+arquitetura+ao+deploy+em+produ%C3%A7%C3%A3o." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=Desenvolvedor+Full+Stack+%E2%80%A2+S%C3%A3o+Paulo%2C+Brasil;Gosto+do+ciclo+inteiro%3A+da+ideia+ao+deploy.;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+CI%2FCD+%E2%80%A2+Azure;Aberto+a+novas+oportunidades." />
 
 <p>
 <a href="https://www.linkedin.com/in/kleberdasilva-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:klebersduarte@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="#-hookline--webhooks-que-não-se-perdem"><img src="https://img.shields.io/badge/🪝_Hookline-ver_projeto-00D9FF?style=for-the-badge&labelColor=0D1117"/></a>
-<a href="#-nexadesk--help-desk-multiempresa-com-ia"><img src="https://img.shields.io/badge/🎫_NexaDesk-ver_projeto-A371F7?style=for-the-badge&labelColor=0D1117"/></a>
 </p>
 
 <img src="https://img.shields.io/badge/📍_São_Paulo,_Brasil-161B22?style=flat-square"/>
@@ -78,9 +76,6 @@ Gosto de participar do ciclo inteiro: a ideia, a arquitetura, o backend e o fron
 <img src="https://img.shields.io/badge/ADRs-15-00D9FF?style=flat-square&labelColor=0D1117"/>
 
 </div>
-
-> [!IMPORTANT]
-> **Provado, não prometido.** O `pnpm chaos` publica 10 mil eventos enquanto derruba o carteiro, o relay, o RabbitMQ, um pod da API e o Postgres. Depois confere cada evento: todos estão no banco exatamente uma vez e cada entrega terminou. No caminho, o teste achou **3 bugs reais**, cada um corrigido no seu próprio PR e um deles com [postmortem](https://github.com/klebers022/hookline/tree/main/docs/postmortems).
 
 <table>
 <tr>
